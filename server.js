@@ -37,6 +37,6 @@ const Blog = mongoose.model("blog", blogSchema)
         }
     })
 //to  run the application on port 5000
-app.listen(process.env.PORT, () => {
+app.listen(process.env.PORT, () => git {
     console.log("Server is running on port 6000");
 })
